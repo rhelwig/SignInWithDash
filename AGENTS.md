@@ -35,7 +35,9 @@ website authentication using Dash Platform identities and DPNS names.
 - Keep testnet and mainnet visibly distinct. Mainnet remains disabled until a
   dedicated security review.
 - Use `rg` for local search.
-- Do not create git commits without the user's permission.
+- You may commit documentation and specification changes, and other changes that do not modify code, without asking, as long as the documentation does not conflict with the current public code.
+- You may commit critical security patches without asking, but alert Ron immediately.
+- Do not commit other code changes until the user has tested and approved them. Others may be using these repos, and untested code could cause problems for them. This does not change any rules about pushing or merging.
 
 ## Documentation
 
