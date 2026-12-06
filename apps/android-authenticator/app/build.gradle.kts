@@ -13,8 +13,8 @@ android {
         // Android 8.0+ (API 26) — broad sideload coverage without Play Services requirements
         minSdk = 26
         targetSdk = 35
-        versionCode = 5
-        versionName = "0.1.2"
+        versionCode = 6
+        versionName = "0.1.3"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -23,7 +23,7 @@ android {
         create("dashTestnet") {
             dimension = "network"
             applicationIdSuffix = ".testnet"
-            versionName = "0.1.2-testnet"
+            versionName = "0.1.3-testnet"
             buildConfigField("boolean", "IS_MAINNET", "false")
             buildConfigField("boolean", "TESTNET_ONLY", "true")
             buildConfigField(
@@ -34,7 +34,7 @@ android {
         }
         create("dashMainnet") {
             dimension = "network"
-            versionName = "0.1.2-mainnet-private"
+            versionName = "0.1.3-mainnet-private"
             buildConfigField("boolean", "IS_MAINNET", "true")
             buildConfigField("boolean", "TESTNET_ONLY", "false")
             buildConfigField(
@@ -105,12 +105,12 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended")
 
     // On-device Dash Platform (same stack as DashPay wallet; no demo-web proxy required)
-    implementation("org.dashj.platform:dash-sdk-android:4.0.0")
-    implementation("org.dashj.platform:dash-sdk-kotlin:4.0.0") {
+    implementation("org.dashj.platform:dash-sdk-android:5.1.0")
+    implementation("org.dashj.platform:dash-sdk-kotlin:5.1.0") {
         exclude(group = "org.bouncycastle", module = "bcprov-jdk15to18")
     }
-    implementation("org.dashj.platform:dash-sdk-java:4.0.0")
-    implementation("org.dashj:dashj-core:22.0.4") {
+    implementation("org.dashj.platform:dash-sdk-java:5.1.0")
+    implementation("org.dashj:dashj-core:24.0.0") {
         exclude(group = "org.bouncycastle", module = "bcprov-jdk15to18")
         exclude(group = "org.bouncycastle", module = "bcprov-jdk15on")
     }
