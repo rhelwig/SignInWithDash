@@ -118,7 +118,7 @@ dependencies {
     implementation("org.dashj.android:dashj-x11-android:1.0.0")
     implementation("org.slf4j:slf4j-android:1.7.36")
     // Single BouncyCastle for app + protocol + dashj
-    implementation("org.bouncycastle:bcprov-jdk18on:1.79")
+    implementation("org.bouncycastle:bcprov-jdk18on:1.85")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
 }
