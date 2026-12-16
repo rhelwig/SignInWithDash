@@ -200,8 +200,9 @@ export function getStartedPage(account: AccountRow | null) {
         before putting a recovery phrase on a device. Source lives under
         <span class="mono">apps/android-authenticator</span> in
         <a href="${esc(REPO_URL)}">${esc(REPO_URL)}</a>.</li>
-      <li>A prebuilt <strong>debug APK</strong> is published for convenience while iterating:
-        <a href="/downloads/siwd-authenticator-testnet-release.apk">Download SIWD Android authenticator (testnet signed release APK)</a>.
+      <li>A prebuilt <strong>signed release APK, version 0.1.3</strong> (Dash SDK 5.1) is published for convenience while iterating:
+        <a href="/downloads/siwd-authenticator-testnet-release.apk">Download SIWD Android authenticator (testnet signed release APK)</a>
+        (<a href="/downloads/siwd-authenticator-testnet-release.apk.sha256">SHA-256 checksum</a>).
         Treat it as a developer sample — verify the build from source for any serious use.</li>
       <li><strong>Real testnet DPNS required on this public site.</strong> You need a Dash Platform
         <em>testnet</em> identity whose finalized DPNS name you control (e.g. from testnet DashPay),
@@ -334,7 +335,8 @@ export function howToTestPage(account: AccountRow | null) {
 
   <div class="panel">
     <h2>APK &amp; source</h2>
-    <p><a href="/downloads/siwd-authenticator-testnet-release.apk">Download testnet signed release APK</a>
+    <p><a href="/downloads/siwd-authenticator-testnet-release.apk">Download testnet signed release APK · 0.1.3</a>
+      · <a href="/downloads/siwd-authenticator-testnet-release.apk.sha256">SHA-256</a>
       · <a href="${esc(REPO_URL)}/tree/main/apps/android-authenticator">Authenticator source</a>
       · <a href="/get-started">Full get-started notes</a></p>
   </div>
